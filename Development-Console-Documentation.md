@@ -45,11 +45,7 @@ Returns: Null
   
 `inventory.AddItem(Item item)`  
 Adds item to inventory  
-Example:   
-`  
-item = new Item(Constructor)  
-inventory.AddItem(item)  
-`  
+Example: `item = new Item(Constructor); inventory.AddItem(item)`    
 Returns: Null  
   
 `inventory.BuildDatabase()`  
