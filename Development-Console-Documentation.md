@@ -47,7 +47,7 @@ Returns: Null
 Adds item to inventory  
 Example:   
 `  
-item = new Item(Constructor)
+item = new Item(Constructor)  
 inventory.AddItem(item)  
 `  
 Returns: Null  
