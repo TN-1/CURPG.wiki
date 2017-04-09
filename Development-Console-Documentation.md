@@ -43,9 +43,13 @@ Clears the inventory
 Example: inventory.Clear()  
 Returns: Null  
   
-`inventory.AddItem(int x)`  
-Adds item to inventory(To be changed)  
-Example: inventory.AddItem(TBD)  
+`inventory.AddItem(Item item)`  
+Adds item to inventory  
+Example:   
+`  
+item = new Item(Constructor)
+inventory.AddItem(item)  
+`  
 Returns: Null  
   
 `inventory.BuildDatabase()`  
