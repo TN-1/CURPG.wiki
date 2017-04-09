@@ -19,3 +19,17 @@ Returns: Null
 Changes tile on current location to index  
 Example: world.ChangeTile(player.Location(), 0)  
 Returns: Null  
+  
+***  
+  
+# this  
+  
+`this.Clear()`  
+Clears the console interface  
+Example: this.Clear()  
+Returns: Null  
+  
+`this.Quit()`  
+Exits the game  
+Example: this.Quit()  
+Returns: Null
