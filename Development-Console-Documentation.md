@@ -32,7 +32,12 @@ Returns: Null
 `this.Quit()`  
 Exits the game  
 Example: this.Quit()  
-Returns: Null  
+Returns: Null    
+  
+`this.NewItem(string type, int id, string name, int weight, string[] args)`  
+Creates new Item of type. args = additional parameters as need per item type.   
+Example: item = this.NewItem("tool", 0, "axe", 0, "0")  
+Returns: Item item  
   
 ***  
   
@@ -45,7 +50,7 @@ Returns: Null
   
 `inventory.AddItem(Item item)`  
 Adds item to inventory  
-Example: item = new Item(Constructor); inventory.AddItem(item)  
+Example: tool = this.NewTool(int x, string s, int y, int z); inventory.AddItem(tool)  
 Returns: Null  
   
 `inventory.BuildDatabase()`  
@@ -53,3 +58,7 @@ Rebuilds the inventory database
 Example: inventory.BuildDatabase()  
 Returns: Null  
   
+`inventory.ListInventory()`  
+Lists current inventory  
+Example: inventory.ListInventory()  
+Returns: s(n)  
