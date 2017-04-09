@@ -32,4 +32,24 @@ Returns: Null
 `this.Quit()`  
 Exits the game  
 Example: this.Quit()  
-Returns: Null
+Returns: Null  
+  
+***  
+  
+# player.Inventory  
+  
+`inventory.Clear()`  
+Clears the inventory  
+Example: inventory.Clear()  
+Returns: Null  
+  
+`inventory.AddItem(int x)`  
+Adds item to inventory(To be changed)  
+Example: inventory.AddItem(TBD)  
+Returns: Null  
+  
+`inventory.BuildDatabase()`  
+Rebuilds the inventory database  
+Example: inventory.BuildDatabase()  
+Returns: Null  
+  
