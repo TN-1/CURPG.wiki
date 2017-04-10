@@ -51,7 +51,7 @@ Returns: Null
   
 `inventory.AddItem(Item item)`  
 Adds item to inventory  
-Example: tool = this.NewTool(int x, string s, int y, int z); inventory.AddItem(tool)  
+Example: tool = this.NewItem("tool", 0, "axe", 0, 1); inventory.AddItem(tool)  
 Returns: Null  
   
 `inventory.BuildDatabase()`  
