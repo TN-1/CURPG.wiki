@@ -40,6 +40,11 @@ Creates new Item of type. args = additional parameters as need per item type.
 Example: item = this.NewItem("tool", 0, "axe", 0, "0")  
 Returns: Item item  
   
+`this.Testing()`  
+Enables/Disables testing mode   
+Example: this.Testing()  
+Returns: null  
+  
 ***  
   
 # player.Inventory  
