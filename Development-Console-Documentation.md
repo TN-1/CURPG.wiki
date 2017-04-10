@@ -16,6 +16,7 @@ Returns: Null
 # World world  
   
 `world.ChangeTile(Player.Location, int index)`  
+`world.ChangeTile(int x, int y, int index)`   
 Changes tile on current location to index  
 Example: world.ChangeTile(player.Location(), 0)  
 Returns: Null  
