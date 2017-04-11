@@ -55,15 +55,11 @@ Example: inventory.Clear()
 Returns: Null  
   
 `inventory.AddItem(Item item)`  
+`inventory.AddItem(int i)`  
 Adds item to inventory  
 Example: tool = this.NewItem("tool", 0, "axe", 0, 1); inventory.AddItem(tool)  
 Returns: Null  
-  
-`inventory.AddItem(int i)`  
-Adds item to inventory  
-Example: tool = inventory.AddItem(0)  
-Returns: Null  
-  
+    
 `inventory.BuildDatabase()`  
 Rebuilds the inventory database  
 Example: inventory.BuildDatabase()  
