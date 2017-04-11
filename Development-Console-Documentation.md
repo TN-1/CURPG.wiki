@@ -34,15 +34,15 @@ Returns: Null
 Exits the game  
 Example: this.Quit()  
 Returns: Null    
-  
-`this.NewItem(string type, int id, string name, int weight, string[] args)`  
-Creates new Item of type. args = additional parameters as need per item type.   
-Example: item = this.NewItem("tool", 0, "axe", 0, "0")  
-Returns: Item item  
-  
+    
 `this.Testing()`  
 Enables/Disables testing mode   
 Example: this.Testing()  
+Returns: null  
+  
+`this.PrintStory(string[] s)`  
+Prints an array of strings to the story panel.   
+Example: this.PrintStory(Array[str](['1', '2', '3']))  
 Returns: null  
   
 ***  
@@ -59,6 +59,11 @@ Adds item to inventory
 Example: tool = this.NewItem("tool", 0, "axe", 0, 1); inventory.AddItem(tool)  
 Returns: Null  
   
+`inventory.AddItem(int i)`  
+Adds item to inventory  
+Example: tool = inventory.AddItem(0)  
+Returns: Null  
+  
 `inventory.BuildDatabase()`  
 Rebuilds the inventory database  
 Example: inventory.BuildDatabase()  
@@ -68,3 +73,8 @@ Returns: Null
 Lists current inventory  
 Example: inventory.ListInventory()  
 Returns: s(n)  
+  
+`inventory.NewItem(string type, int id, string name, int weight, string[] args)`  
+Creates new Item of type. args = additional parameters as need per item type.   
+Example: item = this.NewItem("tool", 0, "axe", 0, "0")  
+Returns: Item item  
