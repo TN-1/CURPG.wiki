@@ -30,29 +30,24 @@ Clears the console interface
 Example: this.Clear()  
 Returns: Null  
   
-`this.Quit()`  
-Exits the game  
-Example: this.Quit()  
-Returns: Null    
-    
+`this.PrintStory(string[] s)`  
+Prints an array of strings to the story panel.   
+Example: this.PrintStory(Array[str](['1', '2', '3']))  
+Returns: null  
+      
 `this.Testing()`  
 Enables/Disables testing mode   
 Example: this.Testing()  
 Returns: null  
   
-`this.PrintStory(string[] s)`  
-Prints an array of strings to the story panel.   
-Example: this.PrintStory(Array[str](['1', '2', '3']))  
-Returns: null  
+`this.Quit()`  
+Exits the game  
+Example: this.Quit()  
+Returns: Null    
   
 ***  
   
 # player.Inventory  
-  
-`inventory.Clear()`  
-Clears the inventory  
-Example: inventory.Clear()  
-Returns: Null  
   
 `inventory.AddItem(Item item)`  
 `inventory.AddItem(int i)`  
@@ -63,6 +58,11 @@ Returns: Null
 `inventory.BuildDatabase()`  
 Rebuilds the inventory database  
 Example: inventory.BuildDatabase()  
+Returns: Null  
+  
+`inventory.Clear()`  
+Clears the inventory  
+Example: inventory.Clear()  
 Returns: Null  
   
 `inventory.ListInventory()`  
