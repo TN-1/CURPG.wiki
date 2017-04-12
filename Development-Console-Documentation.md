@@ -39,12 +39,7 @@ Returns: null
 Enables/Disables testing mode   
 Example: this.Testing()  
 Returns: null  
-  
-`this.Quit()`  
-Exits the game  
-Example: this.Quit()  
-Returns: Null    
-  
+    
 ***  
   
 # player.Inventory  
