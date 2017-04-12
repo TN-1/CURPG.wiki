@@ -33,12 +33,17 @@ Returns: Null
 `this.PrintStory(string[] s)`  
 Prints an array of strings to the story panel.   
 Example: this.PrintStory(Array[str](['1', '2', '3']))  
-Returns: null  
+Returns: Null  
       
+`this.RunScript(string s)`  
+Runs a script in the Scripts folder.   
+Example: this.RunScript("test.lua")  
+Returns: String
+  
 `this.Testing()`  
 Enables/Disables testing mode   
 Example: this.Testing()  
-Returns: null  
+Returns: Null  
     
 ***  
   
@@ -63,7 +68,7 @@ Returns: Null
 `inventory.ListInventory()`  
 Lists current inventory  
 Example: inventory.ListInventory()  
-Returns: s(n)  
+Returns: String(n)  
   
 `inventory.NewItem(string type, int id, string name, int weight, string[] args)`  
 Creates new Item of type. args = additional parameters as need per item type.   
