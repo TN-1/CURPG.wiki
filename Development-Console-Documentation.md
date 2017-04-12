@@ -69,3 +69,13 @@ Returns: s(n)
 Creates new Item of type. args = additional parameters as need per item type.   
 Example: item = this.NewItem("tool", 0, "axe", 0, "0")  
 Returns: Item item  
+  
+***  
+  
+# base  
+  
+`inventory.ChangeScreens(GameScreen currrent, GameScreen target)`
+`inventory.ChangeScreens(string current, string target)`  
+Changes the active screen  
+Example: base.ChangeScreens("Menu", "Play")  
+Returns: Null  
