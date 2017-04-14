@@ -30,6 +30,11 @@ Clears the console interface
 Example: this.Clear()  
 Returns: Null  
   
+`this.DrawInv()`  
+ReDraws the inventory panel  
+Example: this.DrawInv()  
+Returns: Null  
+  
 `this.PrintStory(string[] s)`  
 Prints an array of strings to the story panel.   
 Example: this.PrintStory(Array[str](['1', '2', '3']))  
