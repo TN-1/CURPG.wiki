@@ -75,6 +75,11 @@ Lists current inventory
 Example: inventory.ListInventory()  
 Returns: String(n)  
   
+`inventory.MakeActive(int i)`  
+Makes item at index i the active item  
+Example: inventory.MakeActive(6)  
+Returns: Null   
+  
 `inventory.NewItem(string type, int id, string name, int weight, string[] args)`  
 Creates new Item of type. args = additional parameters as need per item type.   
 Example: item = this.NewItem("tool", 0, "axe", 0, "0")  
