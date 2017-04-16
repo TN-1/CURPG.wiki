@@ -37,7 +37,7 @@ Returns: Null
   
 `this.CreateButton(string label, string action, object[] param = null)`  
 Creates a button with label, that does action on clicked. param are arguments for the action.  
-Example: this.CreateButton("Example", "this.Clear()")  
+Example: this.CreateButton("Example", "Clear")  
 Returns: Button button  
   
 `this.DrawInv()`  
