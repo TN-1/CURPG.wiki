@@ -25,6 +25,11 @@ Returns: Null
   
 # this  
   
+`this.AddNpc(double index, string name, string gender, double age, double height, double weight, double x, double y, double maxx, double maxy)`  
+Adds an NPC to the game  
+Example: this.AddNpc(0, "name", "m", 0, 0, 0, 0, 0, 10, 10)  
+Returns: Null  
+  
 `this.Clear()`  
 Clears the console interface  
 Example: this.Clear()  
