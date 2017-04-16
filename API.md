@@ -1,4 +1,4 @@
-# Player player ![](https://svn.python.org/www/branches/rest2web/beta.python.org/resources/design/logo/python-logo-master-flat-symbolonly.png)
+# Player player
   
 `player.Location()`  
 Prints current location of player.  
