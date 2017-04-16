@@ -30,6 +30,16 @@ Clears the console interface
 Example: this.Clear()  
 Returns: Null  
   
+`this.ClearStory()`  
+Clears the story panel  
+Example: this.ClearStory()  
+Returns: Null  
+  
+`this.CreateButton(string label, string action, object[] param = null)`  
+Creates a button with label, that does action on clicked. param are arguments for the action.  
+Example: this.CreateButton("Example", "this.Clear()")  
+Returns: Button button  
+  
 `this.DrawInv()`  
 ReDraws the inventory panel  
 Example: this.DrawInv()  
@@ -43,7 +53,12 @@ Returns: Null
 `this.RunScript(string s)`  
 Runs a script in the Scripts folder.   
 Example: this.RunScript("test.lua")  
-Returns: String
+Returns: String   
+  
+`this.StoryButtons(Button button)`  
+Adds a button to the story panel.   
+Example: this.StoryButtons(button)  
+Returns: Null  
   
 `this.Testing()`  
 Enables/Disables testing mode   
