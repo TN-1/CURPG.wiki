@@ -51,6 +51,7 @@ Example: this.DrawInv()
 Returns: Null  
   
 `this.PrintStory(string[] s)`  
+`this.PrintStory(string s)`  
 Prints an array of strings to the story panel.   
 Example: this.PrintStory(Array[str](['1', '2', '3']))  
 Returns: Null  
