@@ -61,6 +61,11 @@ Runs a script in the Scripts folder.
 Example: this.RunScript("test.lua")  
 Returns: String   
   
+`this.SetMapZoom(int i)`  
+Sets the minimap zoom level.   
+Example: this.SetMapZoom(10)  
+Returns: Null  
+  
 `this.StoryButtons(Button button)`  
 Adds a button to the story panel.   
 Example: this.StoryButtons(button)  
