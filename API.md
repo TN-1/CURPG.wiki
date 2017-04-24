@@ -5,6 +5,11 @@ Prints current location of player.
 Example: player.Location()  
 Returns: x,y   
   
+`player.SetLock(bool b)`  
+Locks/Unlocks the player  
+Example: player.SetLock(True)  
+Returns: Null  
+  
 `player.Teleport(int x, int y)`  
 Teleports player to coordinates x, y  
 Example: player.Teleport(0,0)  
